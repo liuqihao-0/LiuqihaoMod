@@ -13,7 +13,7 @@ public final class Config {
     
     public static final ModConfigSpec SPEC=BUILDER.build();
     
-    // 在编译期控制DataItem的使用与否.
-    // 其实是我DataItem还没做完,嘻嘻!
+    // 在编译期控制JavaItem的使用与否.
+    // 其实是我JavaItem还没做完,嘻嘻!
     public static final boolean DATA = false;
 }
