@@ -1,4 +1,4 @@
-package com.liuqihao.liuqihaomod.block;
+package com.liuqihao.liuqihaomod.world.level.block;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.HeavyCoreBlock;

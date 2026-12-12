@@ -1,7 +1,7 @@
 package com.liuqihao.liuqihaomod.event;
 
 import com.liuqihao.liuqihaomod.Config;
-import com.liuqihao.liuqihaomod.item.costum.NullItem;
+import com.liuqihao.liuqihaomod.world.item.NullItem;
 import com.liuqihao.liuqihaomod.network.CrashPayload;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
